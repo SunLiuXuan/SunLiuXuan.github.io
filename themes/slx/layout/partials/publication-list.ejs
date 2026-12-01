@@ -1,0 +1,21 @@
+<% publications.forEach(publication => { %>
+<% const links = publication.links || []; %>
+<% const paperUrl = links[0] && links[0].url; %>
+<article class="project-entry publication-entry">
+<% if (publication.image) { %>
+<a class="project-thumb" href="<%= paperUrl %>" aria-label="<%= publication.title %>"><img src="<%= publication.image %>" alt="" loading="lazy"></a>
+<% } else { %>
+<div class="project-thumb publication-placeholder" aria-hidden="true"></div>
+<% } %>
+<div class="project-info">
+<<%= headingTag %>><a href="<%= paperUrl %>"><%= publication.title %></a></<%= headingTag %>>
+<% if (publication.authors) { %>
+<p class="project-authors"><% publication.authors.split(', ').forEach((author, index) => { %><% if (index) { %>, <% } %><% if (author === authorName) { %><strong><%= author %></strong><% } else { %><%= author %><% } %><% }); %></p>
+<% } %>
+<p class="project-meta publication-meta">
+<span><%= [publication.venue, publication.year].filter(Boolean).join(', ') %></span>
+<% if (links.length) { %><span class="project-links"><% links.forEach(link => { %> <a href="<%= link.url %>">[<%= link.label %>]</a><% }); %></span><% } %>
+</p>
+</div>
+</article>
+<% }); %>

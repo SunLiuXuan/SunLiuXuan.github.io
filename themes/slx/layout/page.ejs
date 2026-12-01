@@ -14,7 +14,7 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header wrap">
 <a class="brand" href="<%- url_for('/') %>">SLX's Homepage</a>
-<nav aria-label="Primary navigation"><a href="<%- url_for('/projects/') %>">Projects</a><a href="<%- url_for('/blogs/') %>">Blogs</a><a class="<%= page.path && page.path.indexOf('about/') === 0 ? 'active' : '' %>" href="<%- url_for('/about/') %>">About</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color mode" title="Toggle color mode"><span class="theme-icon theme-icon-light">☀</span><span class="theme-icon theme-icon-dark">☾</span></button></nav>
+<nav aria-label="Primary navigation"><a href="<%- url_for('/publications/') %>">Publications</a><a href="<%- url_for('/projects/') %>">Projects</a><a href="<%- url_for('/blogs/') %>">Blogs</a><a class="<%= page.path && page.path.indexOf('about/') === 0 ? 'active' : '' %>" href="<%- url_for('/about/') %>">About</a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color mode" title="Toggle color mode"><span class="theme-icon theme-icon-light">☀</span><span class="theme-icon theme-icon-dark">☾</span></button></nav>
 </header>
 <% const profile = site.data.profile || {}; %>
 <% if (page.path && page.path.indexOf('about/') === 0) { %>
@@ -48,15 +48,8 @@
 
 <section class="about-section" aria-labelledby="about-publications-title">
 <h2 id="about-publications-title">Publications</h2>
-<div class="about-item-list">
-<% (profile.publications || []).forEach(pub => { %>
-<article class="about-item">
-<h3><%= pub.title %><% if (pub.year) { %><span class="project-year"><%= pub.year %></span><% } %><% if (pub.links && pub.links.length) { %><span class="project-links"><% pub.links.forEach(link => { %> <a href="<%= link.url %>">[<%= link.label %>]</a><% }); %></span><% } %></h3>
-<% if (pub.authors) { %><p><%= pub.authors %></p><% } %>
-<% if (pub.venue) { %><p><em><%= pub.venue %></em></p><% } %>
-<% if (pub.summary) { %><p><%= pub.summary %></p><% } %>
-</article>
-<% }); %>
+<div class="project-display-list about-project-list">
+<%- include('partials/publication-list.ejs', { publications: profile.publications || [], headingTag: 'h3', authorName: profile.name }) %>
 </div>
 </section>
 

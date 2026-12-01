@@ -2,9 +2,9 @@ name: Liuxuan Sun
 greeting: Hi, I'm Liuxuan Sun.
 tagline: Learning, exploring, and sharing.
 avatar: /images/slx1.jpg
-intro: "Hi, I’m Liuxuan Sun, an undergraduate student majoring in Intelligent Science and Technology at Nanjing University. I will continue my studies at NJU as a master’s student under the supervision of Professor Wei Li. My research interests span computer vision, embodied AI, and autonomous driving. I am interested in exploring how intelligent systems perceive, understand, and interact with the physical world."
+intro: "Hi, I’m Liuxuan Sun, an undergraduate student majoring in Intelligence Science and Technology at Nanjing University. I will continue my studies at NJU as a master’s student under the supervision of Professor Wei Li. My research interests span computer vision, embodied AI, and autonomous driving. I am interested in exploring how intelligent systems perceive, understand, and interact with the physical world."
 about: |
-  Hi, I’m Liuxuan Sun, an undergraduate student majoring in [Intelligent Science and Technology](https://is.nju.edu.cn/main.htm) at Nanjing University. I will continue my studies at NJU as a master’s student under the supervision of Professor Wei Li.
+  Hi, I’m Liuxuan Sun, an undergraduate student majoring in [Intelligence Science and Technology](https://is.nju.edu.cn/main.htm) at Nanjing University. I will continue my studies at NJU as a master’s student under the supervision of Professor Wei Li.
 
   My research interests span computer vision, embodied AI, and autonomous driving. I am particularly interested in how AI agents understand visual environments, reason about interactions, and take meaningful actions in the physical world. Currently, I am exploring vision-language-action (VLA) models and world models, and investigating their application to end-to-end autonomous driving.
 
@@ -23,7 +23,7 @@ links:
   - label: ORCID
     url: https://orcid.org/0009-0000-2486-4282
   - label: Google Scholar
-    url: '' # Add your Google Scholar profile URL when available.
+    url: 'https://scholar.google.com/citations?user=bZPoBKoAAAAJ&hl=en&oi=ao'
 news:
   - date: 09/2026
     text: "Redesigned and launched my personal <strong>homepage</strong> with updated sections."
@@ -33,7 +33,7 @@ education:
     school: Nanjing University
     logo: /images/NJUlogo.png
     degree: Undergraduate student · School of Intelligence Science and Technology
-    summary: Undergraduate student majoring in Intelligent Science and Technology.
+    summary: Undergraduate student majoring in Intelligence Science and Technology.
     details:
       - "GPA: 4.58 / 5.0"
       - "Major ranking: 16 / 151; top 10.5%"
@@ -57,14 +57,52 @@ honors:
     detail: In Intersection Group
 
 publications:
-  - title: TBD
-    year: 2027
-    authors: Liuxuan Sun, Collaborators
-    venue: Conference / Journal / Workshop
+  - title: "DriveTTO: Understanding Search and Selection in Test-Time Trajectory Optimization for End-to-End Driving"
+    year: 2026
+    image: /images/DriveTTO.png
+    authors: Xinyao Rao, Zecheng Tang, Zheyuan Lai, Liuxuan Sun, Minjun Yu, Xun Cao, Wei Li
+    venue: arXiv preprint
     links:
-      - label: paper
-        url: '#'
-    summary: Replace this with a short description of the work, its main idea, and its status.
+      - label: arXiv
+        url: https://arxiv.org/abs/2611.29205
+      - label: project
+        url: 'https://rtwotwo.github.io/DriveTTO/'
+      - label: code
+        url: 'https://github.com/Rtwotwo/DriveTTO'
+      - label: demo
+        url: 'https://rtwotwo.github.io/DriveTTO/method-animation.html'
+  - title: "Beyond a Single Human Demonstration: Learning from Scored Trajectory Alternatives for End-to-End Driving"
+    year: 2026
+    image: /images/DriveSTA.png
+    authors: Xinyao Rao, Zecheng Tang, Liuxuan Sun, Zheyuan Lai, Minjun Yu, Xun Cao, Wei Li
+    venue: arXiv preprint
+    links:
+      - label: arXiv
+        url: https://arxiv.org/abs/2611.27515
+      - label: project
+        url: 'https://rtwotwo.github.io/DriveSTA/'
+      - label: code
+        url: 'https://github.com/Rtwotwo/DriveSTA'
+      - label: models
+        url: 'https://huggingface.co/Rtwotwo/DriveSTA/tree/main/weights/Checkpoints'
+      - label: dataset
+        url: 'https://huggingface.co/Rtwotwo/DriveSTA/tree/main/weights/Trajectories'
+      - label: demo
+        url: 'https://rtwotwo.github.io/DriveSTA/assets/videos/drivesta-demo.mp4?v=20261124-trajectories'
+  - title: "Spark-H3: Adaptive Block Sparse Attention for Video Diffusion Models"
+    year: 2026
+    image: /images/Spark-H3.png
+    authors: Zecheng Tang, Jiaye Fu, Youtian Lin, Xinyao Rao, Liuxuan Sun, Jian Zhang, Yao Yao, Wei Li
+    venue: arXiv preprint
+    links:
+      - label: arXiv
+        url: https://arxiv.org/abs/2611.24256
+      - label: blog
+        url: 'https://zechengtang.github.io/Spark-H3/'
+      - label: code
+        url: 'https://github.com/zechengtang/Spark-H3'
+      - label: demo
+        url: 'https://github.com/zechengtang/Spark-H3#demo'
 
 projects:
   - title: NJUIS Wiki
