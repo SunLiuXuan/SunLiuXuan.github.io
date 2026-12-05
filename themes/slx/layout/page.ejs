@@ -7,7 +7,7 @@
 <meta name="description" content="<%= (page.excerpt || page.content || '').replace(/<[^>]*>/g, '').trim().slice(0, 160) %>">
 <link rel="canonical" href="<%= full_url_for(page.path) %>">
 <script>try{const t=localStorage.getItem('slx-theme');const d=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=d;document.documentElement.style.colorScheme=d;}catch(e){}</script>
-<link rel="stylesheet" href="<%- url_for('/css/site.css') %>">
+<link rel="stylesheet" href="<%- url_for('/css/site.css') %>?v=education-logo">
 <script defer src="<%- url_for('/js/theme.js') %>"></script>
 </head>
 <body>

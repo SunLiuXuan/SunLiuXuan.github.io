@@ -2,11 +2,11 @@ name: Liuxuan Sun
 greeting: Hi, I'm Liuxuan Sun.
 tagline: Learning, exploring, and sharing.
 avatar: /images/slx1.jpg
-intro: "Hi, I’m Liuxuan Sun, an undergraduate student majoring in Intelligence Science and Technology at Nanjing University. I will continue my studies at NJU as a master’s student under the supervision of Professor Wei Li. My research interests span computer vision, embodied AI, and autonomous driving. I am interested in exploring how intelligent systems perceive, understand, and interact with the physical world."
+intro: "Hi, I’m Liuxuan Sun, an undergraduate student majoring in Intelligence Science and Technology at Nanjing University. I will continue my studies at NJU as a master’s student under the supervision of Professor Wei Li. My research interests span 3D computer vision, embodied AI, and autonomous driving. I am interested in exploring how intelligent systems perceive, understand, and interact with the physical world."
 about: |
   Hi, I’m Liuxuan Sun, an undergraduate student majoring in [Intelligence Science and Technology](https://is.nju.edu.cn/main.htm) at Nanjing University. I will continue my studies at NJU as a master’s student under the supervision of Professor Wei Li.
 
-  My research interests span computer vision, embodied AI, and autonomous driving. I am particularly interested in how AI agents understand visual environments, reason about interactions, and take meaningful actions in the physical world. Currently, I am exploring vision-language-action (VLA) models and world models, and investigating their application to end-to-end autonomous driving.
+  My research interests span 3D computer vision, embodied AI, and autonomous driving. I am particularly interested in how AI agents understand visual environments, reason about interactions, and take meaningful actions in the physical world. Currently, I am exploring vision-language-action (VLA) models and world models, and investigating their application to end-to-end autonomous driving.
 
   I am always eager to explore new ideas and collaborate on research. Please feel free to reach out to discuss research or potential collaborations!
 interests:
@@ -31,7 +31,7 @@ news:
 education:
   - period: 2023 - present
     school: Nanjing University
-    logo: /images/NJUlogo.png
+    logo: /images/nju.png
     degree: Undergraduate student · School of Intelligence Science and Technology
     summary: Undergraduate student majoring in Intelligence Science and Technology.
     details:
@@ -52,9 +52,6 @@ honors:
   - year: 2024
     title: People's Scholarship, First Prize
     detail: Awarded by Nanjing University
-  - year: 2024
-    title: Second Prize EL Programming Design Contest
-    detail: In Intersection Group
 
 publications:
   - title: "DriveTTO: Understanding Search and Selection in Test-Time Trajectory Optimization for End-to-End Driving"
@@ -91,7 +88,7 @@ publications:
         url: 'https://rtwotwo.github.io/DriveSTA/assets/videos/drivesta-demo.mp4?v=20261124-trajectories'
   - title: "Spark-H3: Adaptive Block Sparse Attention for Video Diffusion Models"
     year: 2026
-    image: /images/Spark-H3.png
+    image: /images/Spark-H3-v2.png
     authors: Zecheng Tang, Jiaye Fu, Youtian Lin, Xinyao Rao, Liuxuan Sun, Jian Zhang, Yao Yao, Wei Li
     venue: arXiv preprint
     links:
